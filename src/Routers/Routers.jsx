@@ -4,15 +4,18 @@ import Home from "../pages/Home";
 import Apps from "../pages/Apps";
 import Installation from "../pages/Installation";
 import Banner from "../Components/Banner";
+import ErrorPage from "../pages/ErrorPage";
 
 export const router = createBrowserRouter([
   {
     path: "/",
     Component: MainLayout,
+    errorElement: <ErrorPage></ErrorPage>,
     children: [
       {
         index: true,
         Component: Home,
+        loader: () => fetch("../Hero.json"),
       },
       {
         path: "/apps",

@@ -1,0 +1,182 @@
+[
+  {
+    "image": "https://i.ibb.co.com/ZzXMf7p8/images-1.jpg",
+    "title": "TaskMaster: Smart Task Organizer",
+    "companyName": "Efficient Labs",
+    "id": 1,
+    "description": "Manage tasks and stay organized with smart reminders.",
+    "size": 42,
+    "reviews": "3.2M",
+    "ratingAvg": 4.6,
+    "downloads": "1.5M+",
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1730 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/sdDMtW4x/images-2.jpg",
+    "title": "FitTrack Pro: Fitness Tracker",
+    "companyName": "Healthify Ltd.",
+    "id": 2,
+    "description": "Track your workouts and fitness goals with ease.",
+    "size": 58,
+    "reviews": "8.7M",
+    "ratingAvg": 4.8,
+    "downloads": "5.2M+",
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 340 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 1600 },
+      { "name": "5 star", "count": 6050 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/ZzXMf7p8/images-1.jpg",
+    "title": "PhotoPro: Mobile Photo Editor",
+    "companyName": "PixelWorks",
+    "id": 3,
+    "description": "Professional photo editing tools right on your phone.",
+    "size": 80,
+    "reviews": "12M",
+    "ratingAvg": 4.5,
+    "downloads": "8.7M+",
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 3100 },
+      { "name": "5 star", "count": 6600 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/kjwTthS/images-4.jpg",
+    "title": "QuickNotes: Fast Note App",
+    "companyName": "MindVault",
+    "id": 4,
+    "description": "A fast and lightweight note-taking app with sync support.",
+    "size": 23,
+    "reviews": "2.1M",
+    "ratingAvg": 4.2,
+    "downloads": "1.9M+",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 650 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/rGnRVYWj/images-5.jpg",
+    "title": "BudgetWise: Expense Tracker",
+    "companyName": "FinSmart",
+    "id": 5,
+    "description": "Track spending and manage your personal budget easily.",
+    "size": 37,
+    "reviews": "4.6M",
+    "ratingAvg": 4.4,
+    "downloads": "3.2M+",
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 1300 },
+      { "name": "5 star", "count": 2220 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/BHZ9t0m8/images-6.jpg",
+    "title": "TravelMate: Explore the World",
+    "companyName": "GlobeSoft",
+    "id": 6,
+    "description": "Find the best travel destinations, hotels, and deals.",
+    "size": 68,
+    "reviews": "9.8M",
+    "ratingAvg": 4.7,
+    "downloads": "7.5M+",
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 2200 },
+      { "name": "5 star", "count": 6100 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/67JNHSGY/images-7.jpg",
+    "title": "CalmSpace: Mind Relaxation App",
+    "companyName": "Serenity Apps",
+    "id": 7,
+    "description": "Meditation and sleep sounds for a relaxed mind.",
+    "size": 48,
+    "reviews": "5.4M",
+    "ratingAvg": 4.9,
+    "downloads": "8.7M+",
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 3820 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/99ByF0zB/images-8.jpg",
+    "title": "Learnify: Fun Learning Hub",
+    "companyName": "EduTech",
+    "id": 8,
+    "description": "Interactive courses and quizzes to make learning fun.",
+    "size": 96,
+    "reviews": "13M",
+    "ratingAvg": 4.3,
+    "downloads": "9.4M+",
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 3800 },
+      { "name": "5 star", "count": 6300 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/gFjjGzMH/images-9.jpg",
+    "title": "CryptoTrack: Market Trends",
+    "companyName": "BlockChainz",
+    "id": 9,
+    "description": "Stay updated on the latest crypto market trends.",
+    "size": 54,
+    "reviews": "8.1M",
+    "ratingAvg": 4.1,
+    "downloads": "3.3M+",
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 2000 },
+      { "name": "5 star", "count": 3700 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/SD9z1VJy/images-10.jpg",
+    "title": "Weatherly: Live Forecast App",
+    "companyName": "SkyNetics",
+    "id": 10,
+    "description": "Accurate weather forecasts and live radar updates.",
+    "size": 35,
+    "reviews": "2.7M",
+    "ratingAvg": 4.0,
+    "downloads": "1.7M+",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 800 }
+    ]
+  }
+]
