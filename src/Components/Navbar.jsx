@@ -4,6 +4,9 @@ import { NavLink } from "react-router";
 import vectorImg from "../assets/Vector (4).png";
 
 const Navbar = () => {
+  const handleNavbarClick = () => {
+    window.open("https://github.com/Ummahabibahabo"); // Play Store URL
+  };
   return (
     <div className="navbar bg-base-100 shadow-sm p-5">
       {/* Navbar Start */}
@@ -122,14 +125,15 @@ const Navbar = () => {
       </div>
 
       {/* Navbar End */}
+
       <div className="navbar-end">
-        <a
+        <button
+          onClick={handleNavbarClick}
           className="btn bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white border-none gap-2 hover:opacity-90"
-          href="https://github.com/Ummahabibahabo"
         >
           <img src={vectorImg} alt="" className="w-5 h-5" />
           Contribute
-        </a>
+        </button>
       </div>
     </div>
   );

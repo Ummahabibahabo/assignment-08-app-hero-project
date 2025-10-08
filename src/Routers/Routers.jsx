@@ -3,6 +3,7 @@ import MainLayout from "../Components/MainLayout";
 import Home from "../pages/Home";
 import Apps from "../pages/Apps";
 import Installation from "../pages/Installation";
+import Banner from "../Components/Banner";
 
 export const router = createBrowserRouter([
   {
