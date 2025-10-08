@@ -5,7 +5,7 @@ const AppCard = ({ app }) => {
   const { title, image, downloads, ratingAvg } = app;
   console.log(app);
   return (
-    <div className="card bg-base-100 w-96 shadow-sm mb-5">
+    <div className="card bg-base-100 w-96 shadow-sm mb-5 hover:scale-105 transition case-in-out ">
       <figure className="p-5   ">
         <div className="overflow-hidden rounded-xl ">
           <img className="w-full object-cover h-75" src={image} alt="" />

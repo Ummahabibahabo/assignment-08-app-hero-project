@@ -34,7 +34,7 @@ const Banner = () => {
         <div className="flex justify-center gap-5 mt-10">
           <button
             onClick={handleGooglePlayClick}
-            className="px-6 py-3 flex items-center gap-3 rounded-xl border border-gray-300 "
+            className="px-6 py-3 flex items-center gap-3 rounded-xl border border-gray-300 hover:bg-gray-200 transition-colors duration-200"
           >
             <img src={BannerImg1} alt="Google Play" />
             <span className="text-[18px] font-semibold">Google Play</span>
@@ -42,7 +42,7 @@ const Banner = () => {
 
           <button
             onClick={handleAppStoreClick}
-            className="px-6 py-3 flex items-center gap-3 rounded-xl border border-gray-300"
+            className="px-6 py-3 flex items-center gap-3 rounded-xl border border-gray-300 hover:bg-gray-200 transition-colors duration-200"
           >
             <img src={BannerImg2} alt="App Store" />
             <span className="text-[18px] font-semibold">App Store</span>
