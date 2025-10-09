@@ -8,12 +8,12 @@ const useApps = () => {
   useEffect(() => {
     setLoading(true);
     axios("../Hero.json")
-      .then((data) => setApps(data.data))
+      .then((res) => setApps(res.data))
       .catch((err) => setError(err))
       .finally(() => setLoading(false));
   }, []);
 
-  return [apps, loading, error];
+  return { apps, loading, error };
 };
 
 export default useApps;

@@ -16,7 +16,6 @@ export const router = createBrowserRouter([
       {
         index: true,
         Component: Home,
-        loader: () => fetch("../Hero.json"),
       },
       {
         path: "/apps",
@@ -27,7 +26,7 @@ export const router = createBrowserRouter([
         Component: Installation,
       },
       {
-        path: "/appDetails",
+        path: "/appDetails/:id",
         Component: AppDetails,
       },
     ],
