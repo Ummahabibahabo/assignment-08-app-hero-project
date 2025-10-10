@@ -6,6 +6,7 @@ import Installation from "../pages/Installation";
 import Banner from "../Components/Banner";
 import ErrorPage from "../pages/ErrorPage";
 import AppDetails from "../Components/AppDetails";
+import NotFound from "../Components/NotFound/NotFound";
 
 export const router = createBrowserRouter([
   {
@@ -28,6 +29,10 @@ export const router = createBrowserRouter([
       {
         path: "/appDetails/:id",
         Component: AppDetails,
+      },
+      {
+        path: "*",
+        element: <NotFound></NotFound>,
       },
     ],
   },

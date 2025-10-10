@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://i.ibb.co.com/QvRT7FKy/download-1.jpg",
+    "title": "WhatsApp Messenger",
+    "companyName": "WhatsApp LLC",
+    "id": 1,
+    "description": "WhatsApp Messenger is a fast, simple, and reliable messaging app that connects you instantly with your friends and family across the world. You can send text messages, make crystal-clear voice and video calls, and share photos, videos, documents, and status updates — all for free. With end-to-end encryption, WhatsApp ensures that your personal conversations remain private and secure, offering peace of mind while staying connected.",
+    "size": 45,
+    "reviews": "120M",
+    "ratingAvg": 4.3,
+    "downloads": "5000M",
+    "ratings": [
+      { "name": "1 star", "count": 5000000 },
+      { "name": "2 star", "count": 3000000 },
+      { "name": "3 star", "count": 7000000 },
+      { "name": "4 star", "count": 20000000 },
+      { "name": "5 star", "count": 90000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/8nhWFDdN/download.jpg",
+    "title": "Instagram",
+    "companyName": "Instagram",
+    "id": 2,
+    "description": "Instagram is your creative platform to capture, share, and explore moments that matter. Post photos, videos, and stories, connect with friends, and follow your favorite creators. Explore trends through Reels, discover inspiring content, and chat with people from around the world. Express yourself through filters, stickers, and effects — Instagram is where creativity meets community.",
+    "size": 80,
+    "reviews": "145M",
+    "ratingAvg": 4.1,
+    "downloads": "1000M",
+    "ratings": [
+      { "name": "1 star", "count": 7000000 },
+      { "name": "2 star", "count": 4000000 },
+      { "name": "3 star", "count": 10000000 },
+      { "name": "4 star", "count": 25000000 },
+      { "name": "5 star", "count": 99000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/S4PD6h5B/download.png",
+    "title": "TikTok",
+    "companyName": "TikTok Pte. Ltd.",
+    "id": 3,
+    "description": "TikTok is the world’s leading short video platform that celebrates creativity and self-expression. Discover millions of entertaining and inspiring videos tailored just for you. From music, dance, comedy, and education — TikTok has something for everyone. Create and edit your own videos easily with trending sounds, filters, and effects that make your content shine.",
+    "size": 120,
+    "reviews": "98M",
+    "ratingAvg": 4.4,
+    "downloads": "3000M",
+    "ratings": [
+      { "name": "1 star", "count": 6000000 },
+      { "name": "2 star", "count": 4000000 },
+      { "name": "3 star", "count": 9000000 },
+      { "name": "4 star", "count": 22000000 },
+      { "name": "5 star", "count": 56000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/XxVZj7G9/download-1.png",
+    "title": "Snapchat",
+    "companyName": "Snap Inc",
+    "id": 4,
+    "description": "Snapchat lets you be yourself and share life’s moments in a fun and creative way. Capture snaps, add lenses, filters, and stickers to express yourself, and share them with friends instantly. Chat, make video calls, or explore stories from people and brands around the world. With privacy at its core, Snapchat helps you stay close while keeping your moments personal.",
+    "size": 75,
+    "reviews": "85M",
+    "ratingAvg": 4.2,
+    "downloads": "2000M",
+    "ratings": [
+      { "name": "1 star", "count": 5000000 },
+      { "name": "2 star", "count": 3500000 },
+      { "name": "3 star", "count": 8000000 },
+      { "name": "4 star", "count": 21000000 },
+      { "name": "5 star", "count": 48000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/1fr1ZnCx/download-2.png",
+    "title": "Spotify: Music and Podcasts",
+    "companyName": "Spotify AB",
+    "id": 5,
+    "description": "Spotify brings you millions of songs and podcasts from artists all over the world. Create your own playlists, explore new genres, and listen to personalized recommendations based on your mood and taste. Whether you’re commuting, studying, or relaxing — Spotify has the perfect soundtrack for every moment. Stream offline, enjoy ad-free listening, and discover the magic of music.",
+    "size": 60,
+    "reviews": "115M",
+    "ratingAvg": 4.5,
+    "downloads": "1000M",
+    "ratings": [
+      { "name": "1 star", "count": 4000000 },
+      { "name": "2 star", "count": 2500000 },
+      { "name": "3 star", "count": 6000000 },
+      { "name": "4 star", "count": 20000000 },
+      { "name": "5 star", "count": 83000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/fVPHzCjW/download-3.png",
+    "title": "Facebook",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 6,
+    "description": "Facebook helps you stay connected and share your life with friends, family, and communities. Post updates, share photos and videos, join interest-based groups, and follow pages you care about. With Facebook Marketplace, discover new products and local deals. Stay informed, entertained, and inspired — all within one app.",
+    "size": 90,
+    "reviews": "135M",
+    "ratingAvg": 4.0,
+    "downloads": "5000M",
+    "ratings": [
+      { "name": "1 star", "count": 7000000 },
+      { "name": "2 star", "count": 4500000 },
+      { "name": "3 star", "count": 8500000 },
+      { "name": "4 star", "count": 22000000 },
+      { "name": "5 star", "count": 92000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/d0PV1By2/download-4.png",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 7,
+    "description": "YouTube is the global hub for video content, where you can watch, upload, and share videos with the world. From music and education to news, comedy, and entertainment — YouTube has everything. Subscribe to your favorite channels, join live streams, and explore trending videos. With YouTube Premium, enjoy ad-free viewing and offline downloads.",
+    "size": 150,
+    "reviews": "200M",
+    "ratingAvg": 4.6,
+    "downloads": "10000M",
+    "ratings": [
+      { "name": "1 star", "count": 6000000 },
+      { "name": "2 star", "count": 3000000 },
+      { "name": "3 star", "count": 7000000 },
+      { "name": "4 star", "count": 30000000 },
+      { "name": "5 star", "count": 160000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/mgYMm1p/download-5.png",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "id": 8,
+    "description": "Google Maps helps you navigate the world with real-time GPS, traffic, and transit information. Find the best routes, explore local businesses, and discover new places around you. Whether you’re driving, walking, or using public transport — Google Maps provides accurate directions and live updates to help you reach your destination safely.",
+    "size": 100,
+    "reviews": "110M",
+    "ratingAvg": 4.4,
+    "downloads": "5000M",
+    "ratings": [
+      { "name": "1 star", "count": 3500000 },
+      { "name": "2 star", "count": 2000000 },
+      { "name": "3 star", "count": 5000000 },
+      { "name": "4 star", "count": 20000000 },
+      { "name": "5 star", "count": 75000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/6Jq12FS7/download-6.png",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "id": 9,
+    "description": "Netflix lets you stream unlimited movies, TV shows, documentaries, and exclusive series anytime, anywhere. Enjoy personalized recommendations, download content for offline viewing, and watch across all your devices. With a massive library of entertainment, Netflix makes binge-watching effortless and enjoyable for everyone.",
+    "size": 120,
+    "reviews": "90M",
+    "ratingAvg": 4.3,
+    "downloads": "1000M",
+    "ratings": [
+      { "name": "1 star", "count": 4000000 },
+      { "name": "2 star", "count": 3000000 },
+      { "name": "3 star", "count": 6000000 },
+      { "name": "4 star", "count": 22000000 },
+      { "name": "5 star", "count": 56000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/fzmrfQPS/download-2.jpg",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications, Inc.",
+    "id": 10,
+    "description": "Zoom brings people together through seamless video conferencing, webinars, and chat. Whether it’s a work meeting, online class, or virtual event, Zoom makes communication effortless. With features like screen sharing, background blur, and end-to-end encryption, it’s the go-to tool for remote collaboration and productivity.",
+    "size": 70,
+    "reviews": "85M",
+    "ratingAvg": 4.2,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 3500000 },
+      { "name": "2 star", "count": 2500000 },
+      { "name": "3 star", "count": 4500000 },
+      { "name": "4 star", "count": 18000000 },
+      { "name": "5 star", "count": 54000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/0jZfwsZZ/download-3.jpg",
+    "title": "Twitter",
+    "companyName": "Twitter, Inc.",
+    "id": 11,
+    "description": "Twitter keeps you informed and engaged with the latest news, opinions, and conversations worldwide. Follow topics that interest you, interact with global communities, and share your thoughts instantly. From breaking news to trending memes — Twitter is where the world talks in real-time.",
+    "size": 60,
+    "reviews": "75M",
+    "ratingAvg": 4.0,
+    "downloads": "1000M",
+    "ratings": [
+      { "name": "1 star", "count": 6000000 },
+      { "name": "2 star", "count": 3500000 },
+      { "name": "3 star", "count": 7000000 },
+      { "name": "4 star", "count": 19000000 },
+      { "name": "5 star", "count": 42000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/S479jsNf/download-7.png",
+    "title": "LinkedIn",
+    "companyName": "LinkedIn Corporation",
+    "id": 12,
+    "description": "LinkedIn is the world’s largest professional network that helps you connect, learn, and grow your career. Discover new job opportunities, build your brand, and connect with industry leaders. Stay updated on professional insights and expand your network — all in one trusted platform.",
+    "size": 85,
+    "reviews": "40M",
+    "ratingAvg": 4.3,
+    "downloads": "700M",
+    "ratings": [
+      { "name": "1 star", "count": 2000000 },
+      { "name": "2 star", "count": 1500000 },
+      { "name": "3 star", "count": 3000000 },
+      { "name": "4 star", "count": 12000000 },
+      { "name": "5 star", "count": 22000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/k2Q8RjZM/download-8.png",
+    "title": "Pinterest",
+    "companyName": "Pinterest, Inc.",
+    "id": 13,
+    "description": "Pinterest is your visual discovery engine for inspiration and ideas. Explore millions of creative posts on fashion, home décor, recipes, and more. Save your favorite pins, organize them into boards, and bring your ideas to life. Pinterest turns imagination into reality — one pin at a time.",
+    "size": 70,
+    "reviews": "35M",
+    "ratingAvg": 4.4,
+    "downloads": "450M",
+    "ratings": [
+      { "name": "1 star", "count": 1500000 },
+      { "name": "2 star", "count": 1000000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 11000000 },
+      { "name": "5 star", "count": 18000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/9kx1qdQp/download-9.png",
+    "title": "Tinder",
+    "companyName": "Tinder Inc.",
+    "id": 14,
+    "description": "Tinder helps you meet new people and discover meaningful connections nearby. Swipe right to match, chat, and plan dates with people who share your interests. With safety features and smart recommendations, Tinder makes dating fun, simple, and secure for everyone.",
+    "size": 50,
+    "reviews": "25M",
+    "ratingAvg": 3.9,
+    "downloads": "400M",
+    "ratings": [
+      { "name": "1 star", "count": 5000000 },
+      { "name": "2 star", "count": 3500000 },
+      { "name": "3 star", "count": 6000000 },
+      { "name": "4 star", "count": 4500000 },
+      { "name": "5 star", "count": 10500000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/DPPTYh74/download-10.png",
+    "title": "Uber",
+    "companyName": "Uber Technologies, Inc.",
+    "id": 15,
+    "description": "Uber makes getting around easy and affordable. Book rides on-demand, track your driver in real-time, and pay seamlessly through the app. You can also order food with Uber Eats and get it delivered to your door. Safe, convenient, and available 24/7 — Uber takes you wherever you need to go.",
+    "size": 65,
+    "reviews": "40M",
+    "ratingAvg": 4.1,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 4000000 },
+      { "name": "2 star", "count": 3000000 },
+      { "name": "3 star", "count": 7000000 },
+      { "name": "4 star", "count": 9000000 },
+      { "name": "5 star", "count": 17000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/MYdjrPK/download-11.png",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 16,
+    "description": "Telegram is a fast, secure, and cloud-based messaging app that puts privacy first. Send messages, photos, videos, and large files instantly across all your devices. Create channels, join groups, and enjoy unlimited cloud storage for your chats and media — all completely free.",
+    "size": 50,
+    "reviews": "60M",
+    "ratingAvg": 4.4,
+    "downloads": "700M",
+    "ratings": [
+      { "name": "1 star", "count": 3000000 },
+      { "name": "2 star", "count": 2000000 },
+      { "name": "3 star", "count": 4000000 },
+      { "name": "4 star", "count": 16000000 },
+      { "name": "5 star", "count": 35000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/NdbyTKcq/download-12.png",
+    "title": "Amazon Shopping",
+    "companyName": "Amazon Mobile LLC",
+    "id": 17,
+    "description": "Amazon Shopping gives you access to millions of products across every category — from electronics to fashion, groceries, and more. Browse, compare prices, track orders, and enjoy fast and reliable delivery. With personalized deals and secure payments, Amazon makes online shopping simple and stress-free.",
+    "size": 120,
+    "reviews": "110M",
+    "ratingAvg": 4.5,
+    "downloads": "1000M",
+    "ratings": [
+      { "name": "1 star", "count": 5000000 },
+      { "name": "2 star", "count": 2500000 },
+      { "name": "3 star", "count": 7000000 },
+      { "name": "4 star", "count": 20000000 },
+      { "name": "5 star", "count": 76000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/mf7wzL6Z/download-13.png",
+    "title": "Canva: Design, Photo & Video",
+    "companyName": "Canva",
+    "id": 18,
+    "description": "Canva makes graphic design simple for everyone. Create professional posters, logos, videos, and social media posts with drag-and-drop tools and ready-made templates. Whether you’re a designer or beginner, Canva gives you everything you need to make your ideas stand out beautifully.",
+    "size": 90,
+    "reviews": "50M",
+    "ratingAvg": 4.7,
+    "downloads": "300M",
+    "ratings": [
+      { "name": "1 star", "count": 1500000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 2000000 },
+      { "name": "4 star", "count": 10000000 },
+      { "name": "5 star", "count": 37000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/XXhG5xgK/download-14.png",
+    "title": "Duolingo: Learn Languages",
+    "companyName": "Duolingo",
+    "id": 19,
+    "description": "Duolingo makes language learning fun and effective with interactive lessons, challenges, and rewards. Practice speaking, listening, reading, and writing — all in bite-sized sessions designed for daily progress. Whether you’re learning Spanish, English, or Japanese, Duolingo turns learning into a game.",
+    "size": 55,
+    "reviews": "80M",
+    "ratingAvg": 4.7,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 1500000 },
+      { "name": "2 star", "count": 1000000 },
+      { "name": "3 star", "count": 3000000 },
+      { "name": "4 star", "count": 13000000 },
+      { "name": "5 star", "count": 62000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/HMswgzw/download-15.png",
+    "title": "Adobe Lightroom",
+    "companyName": "Adobe Inc.",
+    "id": 20,
+    "description": "Adobe Lightroom is a professional photo editing app that helps you enhance your images with precision and creativity. Adjust lighting, color, and tone, apply filters, and organize your photo library easily. Whether you’re a beginner or pro photographer, Lightroom gives you the tools to make every shot look its best.",
+    "size": 95,
+    "reviews": "40M",
+    "ratingAvg": 4.6,
+    "downloads": "200M",
+    "ratings": [
+      { "name": "1 star", "count": 1000000 },
+      { "name": "2 star", "count": 700000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 10000000 },
+      { "name": "5 star", "count": 26000000 }
+    ]
+  }
+]

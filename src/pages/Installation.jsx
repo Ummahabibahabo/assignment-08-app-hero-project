@@ -1,8 +1,11 @@
 import React, { useEffect, useState } from "react";
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+
 import downloadIcon from "../assets/assets/icon-downloads.png";
 import ratingIcon from "../assets/assets/icon-ratings.png";
 
-//  Helper Function
+// Helper Function
 const parseDownloads = (downloads) => {
   if (!downloads) return 0;
 
@@ -21,7 +24,7 @@ const Installation = () => {
   const [appsList, setAppsList] = useState([]);
   const [sortOrder, setSortOrder] = useState("none");
 
-  // LocalStorage
+  // Load apps from localStorage on mount
   useEffect(() => {
     const savedApps = JSON.parse(localStorage.getItem("appsList"));
     if (savedApps) setAppsList(savedApps);
@@ -42,7 +45,7 @@ const Installation = () => {
     return sorted;
   };
 
-  // App Size দেখানোর ফাংশন
+  // App Size function
   const getAppSize = (app) => `${app.size || "Unknown"} MB`;
 
   return (
@@ -112,16 +115,32 @@ const Installation = () => {
             <button
               className="bg-[#00D390] hover:bg-[#00b07a] text-white font-medium text-sm py-2 px-4 rounded-lg transition-all"
               onClick={() => {
+                // Remove from state
                 const updated = appsList.filter((item) => item.id !== app.id);
                 setAppsList(updated);
+
+                // Update localStorage
                 localStorage.setItem("appsList", JSON.stringify(updated));
+
+                // Show toast
+                toast.info(`"${app.title}" has been uninstalled.`);
               }}
             >
               Uninstall
             </button>
           </div>
         ))}
+
+        {/* No apps case */}
+        {appsList.length === 0 && (
+          <p className="text-center text-gray-500 text-[40px] mt-10">
+            You haven't installed any apps yet.
+          </p>
+        )}
       </div>
+
+      {/* Toast container */}
+      <ToastContainer position="top-right" autoClose={3000} />
     </div>
   );
 };
